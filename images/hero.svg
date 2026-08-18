@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#183f30"/><stop offset="1" stop-color="#a47a35"/></linearGradient></defs>
+<rect width="1600" height="900 fill="url(#g)"/>
+<circle cx="1250" cy="260" r="230" fill="#fff" opacity=".08"/>
+<circle cx="1300" cy="650" r="340" fill="#fff" opacity=".06"/>
+<path d="M930 170h250l-55 500H985z" fill="#f4eee1" opacity=".88"/>
+<path d="M1010 170h90v500h-90z" fill="#d8aa51" opacity=".45"/>
+<path d="M1080 170l80 80-65 65-75-80z" fill="#fff" opacity=".75"/>
+<text x="80" y="790" fill="#fff" opacity=".22" font-family="Georgia" font-size="72">SHARMA</text>
+</svg>

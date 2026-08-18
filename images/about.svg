@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+<rect width="900" height="1100" fill="#efe8dc"/>
+<rect x="110" y="100" width="680" height="900" rx="28" fill="#12372a"/>
+<path d="M280 270h340l-45 560H325z" fill="#f5f0e5"/>
+<path d="M360 270h180v560H360z" fill="#d7a84b" opacity=".55"/>
+<circle cx="450" cy="235" r="75" fill="#d7a84b" opacity=".45"/>
+<text x="450" y="930" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="44">GARMENT CARE</text>
+</svg>

@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sharma Drycleaning | Professional Dry Cleaning & Laundry Services</title>
+    <meta name="description" content="Sharma Drycleaning offers professional dry cleaning, laundry, ironing, stain removal and convenient doorstep pickup and delivery.">
+    <meta name="keywords" content="Sharma Drycleaning, dry cleaning, laundry, ironing, stain removal, suit cleaning, saree cleaning, doorstep dry cleaning">
+    <meta name="author" content="Sharma Drycleaning">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#12372a">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+
+    <style>
+        :root{--primary:#12372a;--primary-dark:#0b261c;--accent:#d7a84b;--cream:#f7f4ed;--white:#fff;--text:#202521;--muted:#68716b;--border:#e5e2da}
+        *{box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{margin:0;background:#fff;color:var(--text);font:16px/1.6 "DM Sans",sans-serif}
+        a{text-decoration:none;color:inherit}
+        img{max-width:100%;display:block}
+        .container{width:min(1180px,92%);margin:auto}
+
+        header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
+        .navbar{height:78px;display:flex;align-items:center;justify-content:space-between}
+        .logo{display:flex;align-items:center;gap:12px}
+        .logo-mark{width:42px;height:42px;background:var(--primary);color:var(--accent);border-radius:10px;display:grid;place-items:center;font:700 22px "Playfair Display",serif}
+        .logo-text{font-weight:700;font-size:19px;color:var(--primary)}
+        .logo-text span{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:500}
+        nav{display:flex;gap:30px;align-items:center}
+        nav a{font-size:14px;font-weight:600;color:#4b534e}
+        nav a:hover{color:var(--primary)}
+        .nav-cta{background:var(--primary);color:#fff!important;padding:11px 18px;border-radius:7px}
+
+        .hero{min-height:650px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(9,34,24,.96),rgba(9,34,24,.82) 48%,rgba(9,34,24,.25)),url("images/hero.svg") center/cover}
+        .hero-content{max-width:670px;padding:80px 0}
+        .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:700;color:var(--accent);margin-bottom:18px}
+        .eyebrow:before{content:"";width:28px;height:2px;background:var(--accent)}
+        .hero h1{font:700 clamp(44px,6vw,76px)/1.05 "Playfair Display",serif;margin:0 0 24px}
+        .hero h1 span{color:var(--accent)}
+        .hero p{font-size:18px;color:rgba(255,255,255,.82);max-width:570px;margin:0 0 32px}
+        .hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
+        .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:7px;font-weight:700;font-size:14px;transition:.25s;border:0;cursor:pointer}
+        .btn-primary{background:var(--accent);color:#17120a}
+        .btn-primary:hover{transform:translateY(-2px)}
+        .btn-outline{border:1px solid rgba(255,255,255,.5);color:#fff}
+        .btn-outline:hover{background:#fff;color:var(--primary)}
+
+        .trust-bar{background:var(--cream);border-bottom:1px solid var(--border)}
+        .trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+        .trust-item{padding:22px 15px;text-align:center;border-right:1px solid var(--border)}
+        .trust-item:last-child{border-right:0}
+        .trust-item strong{display:block;color:var(--primary);font-size:15px}
+        .trust-item span{color:var(--muted);font-size:12px}
+
+        section{padding:90px 0}
+        .section-heading{max-width:650px;margin-bottom:48px}
+        .section-heading.center{margin-left:auto;margin-right:auto;text-align:center}
+        .section-heading h2{font:600 clamp(34px,4vw,48px)/1.15 "Playfair Display",serif;color:var(--primary);margin:0 0 14px}
+        .section-heading p{color:var(--muted)}
+
+        .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+        .service-card{border:1px solid var(--border);border-radius:12px;padding:28px;transition:.25s;background:#fff}
+        .service-card:hover{transform:translateY(-5px);border-color:#cfc8b8;box-shadow:0 15px 40px rgba(0,0,0,.06)}
+        .service-icon{width:48px;height:48px;border-radius:10px;background:var(--cream);display:grid;place-items:center;font-size:22px;margin-bottom:20px}
+        .service-card h3{color:var(--primary);margin:0 0 8px;font-size:17px}
+        .service-card p{color:var(--muted);font-size:13px;margin:0}
+
+        .process{background:var(--cream)}
+        .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+        .process-number{font:700 52px/1 "Playfair Display",serif;color:var(--accent);margin-bottom:18px}
+        .process-card h3{color:var(--primary);margin:0 0 8px}
+        .process-card p{font-size:14px;color:var(--muted);margin:0}
+
+        .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+        .about-image{height:520px;border-radius:14px;overflow:hidden}
+        .about-image img{width:100%;height:100%;object-fit:cover}
+        .about-content h2{font:600 46px/1.15 "Playfair Display",serif;color:var(--primary);margin:0 0 20px}
+        .about-content p{color:var(--muted);margin:0 0 22px}
+        .check-list{display:grid;gap:13px;margin:25px 0 30px}
+        .check{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+        .check span{width:22px;height:22px;background:var(--primary);color:#fff;border-radius:50%;display:grid;place-items:center;font-size:12px}
+
+        .cta{padding:75px 0;background:var(--primary);color:#fff}
+        .cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+        .cta h2{font:600 42px/1.15 "Playfair Display",serif;margin:0 0 10px}
+        .cta p{color:rgba(255,255,255,.72);margin:0}
+
+        .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+        .review-card{padding:28px;border:1px solid var(--border);border-radius:12px}
+        .stars{color:var(--accent);letter-spacing:3px;margin-bottom:15px}
+        .review-card p{color:#505852;font-size:14px;margin:0 0 20px}
+        .reviewer{font-weight:700;color:var(--primary);font-size:14px}
+
+        .contact{background:var(--cream)}
+        .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}
+        .contact-info h2{font:600 44px/1.15 "Playfair Display",serif;color:var(--primary);margin:0 0 18px}
+        .contact-info>p{color:var(--muted);margin:0 0 30px}
+        .contact-detail{margin-bottom:20px}
+        .contact-detail strong{display:block;color:var(--primary);margin-bottom:4px}
+        .contact-detail span{color:var(--muted);font-size:14px}
+        .booking-form{background:#fff;padding:35px;border-radius:14px;border:1px solid var(--border)}
+        .booking-form h3{color:var(--primary);font-size:22px;margin:0 0 22px}
+        .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+        .form-group{display:flex;flex-direction:column;gap:7px}
+        .form-group.full{grid-column:1/-1}
+        label{font-size:12px;font-weight:700;color:#4c554f}
+        input,select,textarea{width:100%;border:1px solid var(--border);border-radius:7px;padding:13px 14px;font:14px "DM Sans",sans-serif;outline:0;background:#fff}
+        input:focus,select:focus,textarea:focus{border-color:var(--primary)}
+        textarea{resize:vertical;min-height:100px}
+        .form-button{margin-top:18px;width:100%}
+        #form-message{margin:12px 0 0;text-align:center;font-size:13px;font-weight:600;color:var(--primary)}
+
+        footer{background:#081c14;color:#fff;padding:45px 0 25px}
+        .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px;padding-bottom:35px}
+        footer h3{font:600 25px "Playfair Display",serif;margin:0 0 12px}
+        footer p,footer a{color:rgba(255,255,255,.62);font-size:13px}
+        footer h4{margin:0 0 14px;color:var(--accent)}
+        .footer-links{display:grid;gap:8px}
+        .copyright{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;text-align:center;color:rgba(255,255,255,.45);font-size:12px}
+
+        .whatsapp{position:fixed;right:22px;bottom:22px;width:56px;height:56px;background:#25D366;color:#fff;border-radius:50%;display:grid;place-items:center;font-size:25px;z-index:999;box-shadow:0 8px 25px rgba(0,0,0,.2)}
+        .menu{display:none;background:none;border:0;font-size:25px;color:var(--primary);cursor:pointer}
+        .reveal{opacity:0;transform:translateY(25px);transition:.7s ease}
+        .reveal.visible{opacity:1;transform:none}
+
+        @media(max-width:900px){
+            nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--border)}
+            nav.open{display:flex}
+            .menu{display:block}
+            .trust-grid,.service-grid,.process-grid{grid-template-columns:repeat(2,1fr)}
+            .about-grid,.contact-grid{grid-template-columns:1fr}
+            .about-image{height:400px}
+            .review-grid{grid-template-columns:1fr}
+            .cta-inner{flex-direction:column;align-items:flex-start}
+            .footer-grid{grid-template-columns:1fr 1fr}
+        }
+        @media(max-width:600px){
+            section{padding:65px 0}
+            .hero{min-height:620px}
+            .hero h1{font-size:46px}
+            .hero p{font-size:16px}
+            .trust-grid,.service-grid,.process-grid{grid-template-columns:1fr}
+            .trust-item{border-right:0;border-bottom:1px solid var(--border)}
+            .form-grid{grid-template-columns:1fr}
+            .form-group.full{grid-column:auto}
+            .footer-grid{grid-template-columns:1fr;gap:30px}
+            .booking-form{padding:25px}
+            .cta h2{font-size:34px}
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <div class="container navbar">
+        <a href="#" class="logo">
+            <div class="logo-mark">S</div>
+            <div class="logo-text">Sharma Drycleaning<span>CARE • CLEAN • FRESH</span></div>
+        </a>
+
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#process">How It Works</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="nav-cta">Book Pickup</a>
+        </nav>
+
+        <button class="menu" aria-label="Open menu">☰</button>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content reveal">
+                <div class="eyebrow">Professional Garment Care</div>
+                <h1>Your Clothes.<br><span>Our Expertise.</span></h1>
+                <p>Professional dry cleaning, laundry and garment care with convenient doorstep pickup and delivery.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Book a Pickup</a>
+                    <a href="https://wa.me/919999999999" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="container trust-grid">
+            <div class="trust-item"><strong>Professional Cleaning</strong><span>Carefully handled garments</span></div>
+            <div class="trust-item"><strong>Doorstep Pickup</strong><span>Convenient collection service</span></div>
+            <div class="trust-item"><strong>Quality Checked</strong><span>Every garment inspected</span></div>
+            <div class="trust-item"><strong>On-Time Delivery</strong><span>Delivered when promised</span></div>
+        </div>
+    </div>
+
+    <section id="services">
+        <div class="container">
+            <div class="section-heading center reveal">
+                <div class="eyebrow">Our Services</div>
+                <h2>Complete Care For Your Wardrobe</h2>
+                <p>From everyday clothing to your most delicate garments, we provide specialized cleaning and finishing services.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card reveal"><div class="service-icon">👔</div><h3>Dry Cleaning</h3><p>Professional cleaning for suits, shirts, dresses and premium garments.</p></article>
+                <article class="service-card reveal"><div class="service-icon">🧺</div><h3>Laundry</h3><p>Fresh, hygienic and carefully cleaned everyday clothes.</p></article>
+                <article class="service-card reveal"><div class="service-icon">✨</div><h3>Steam Ironing</h3><p>Crisp finishing that keeps your clothes looking fresh and presentable.</p></article>
+                <article class="service-card reveal"><div class="service-icon">👗</div><h3>Saree Cleaning</h3><p>Special care for delicate sarees, silk and designer fabrics.</p></article>
+                <article class="service-card reveal"><div class="service-icon">🤵</div><h3>Suit & Blazer</h3><p>Professional care for formal and premium business wear.</p></article>
+                <article class="service-card reveal"><div class="service-icon">💍</div><h3>Wedding Wear</h3><p>Careful cleaning and preservation for special occasion garments.</p></article>
+                <article class="service-card reveal"><div class="service-icon">🛏️</div><h3>Blankets & Quilts</h3><p>Deep cleaning for blankets, quilts and bulky household fabrics.</p></article>
+                <article class="service-card reveal"><div class="service-icon">🧥</div><h3>Stain Removal</h3><p>Specialized treatment for stubborn and difficult stains.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-heading center reveal">
+                <div class="eyebrow">Simple Process</div>
+                <h2>Cleaning Made Easy</h2>
+                <p>No waiting in queues. Book a pickup and let us take care of the rest.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-card reveal"><div class="process-number">01</div><h3>Book a Pickup</h3><p>Call, WhatsApp or submit the pickup form.</p></div>
+                <div class="process-card reveal"><div class="process-number">02</div><h3>We Collect</h3><p>Our team collects your garments from your doorstep.</p></div>
+                <div class="process-card reveal"><div class="process-number">03</div><h3>We Clean</h3><p>Your clothes go through the appropriate cleaning process.</p></div>
+                <div class="process-card reveal"><div class="process-number">04</div><h3>We Deliver</h3><p>Fresh, clean and carefully packed clothes are delivered back to you.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container about-grid">
+            <div class="about-image reveal"><img src="images/about.svg" alt="Professional garment care"></div>
+            <div class="about-content reveal">
+                <div class="eyebrow">About Sharma Drycleaning</div>
+                <h2>We Treat Every Garment With Care.</h2>
+                <p>At Sharma Drycleaning, we believe that every garment deserves the right cleaning process. From your daily clothes to your most valuable outfits, we focus on quality, care and reliable service.</p>
+                <div class="check-list">
+                    <div class="check"><span>✓</span>Professional garment handling</div>
+                    <div class="check"><span>✓</span>Specialized stain treatment</div>
+                    <div class="check"><span>✓</span>Hygienic cleaning process</div>
+                    <div class="check"><span>✓</span>Convenient pickup & delivery</div>
+                </div>
+                <a href="#contact" class="btn btn-primary">Book Your Pickup</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container cta-inner">
+            <div><h2>Fresh Clothes.<br>Zero Hassle.</h2><p>Schedule a pickup and leave the cleaning to us.</p></div>
+            <a href="#contact" class="btn btn-primary">Schedule Pickup</a>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <div class="container">
+            <div class="section-heading center reveal">
+                <div class="eyebrow">Customer Reviews</div>
+                <h2>Trusted By Our Customers</h2>
+                <p>We believe great service is measured by happy, returning customers.</p>
+            </div>
+
+            <div class="review-grid">
+                <article class="review-card reveal"><div class="stars">★★★★★</div><p>"Very good service. My suits were cleaned properly and the finishing was excellent."</p><div class="reviewer">— Customer Name</div></article>
+                <article class="review-card reveal"><div class="stars">★★★★★</div><p>"The pickup and delivery service is very convenient. Clothes were returned fresh and well packed."</p><div class="reviewer">— Customer Name</div></article>
+                <article class="review-card reveal"><div class="stars">★★★★★</div><p>"Good quality and professional behaviour. Definitely recommend Sharma Drycleaning."</p><div class="reviewer">— Customer Name</div></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info reveal">
+                <div class="eyebrow">Get In Touch</div>
+                <h2>Ready To Give Your Clothes Better Care?</h2>
+                <p>Book a pickup today or contact us to know more about our services and pricing.</p>
+                <div class="contact-detail"><strong>📞 Phone</strong><span>+91 99999 99999</span></div>
+                <div class="contact-detail"><strong>💬 WhatsApp</strong><span>Available for quick enquiries & bookings</span></div>
+                <div class="contact-detail"><strong>📍 Service Area</strong><span>Your City / Local Area</span></div>
+                <div class="contact-detail"><strong>🕒 Working Hours</strong><span>Monday – Sunday | 9:00 AM – 8:00 PM</span></div>
+            </div>
+
+            <div class="booking-form reveal">
+                <h3>Book a Pickup</h3>
+                <form id="booking-form">
+                    <div class="form-grid">
+                        <div class="form-group"><label for="name">Full Name</label><input id="name" required placeholder="Your name"></div>
+                        <div class="form-group"><label for="phone">Mobile Number</label><input id="phone" type="tel" required placeholder="Your mobile number"></div>
+                        <div class="form-group"><label for="date">Preferred Pickup Date</label><input id="date" type="date" required></div>
+                        <div class="form-group"><label for="service">Service Required</label><select id="service"><option>Dry Cleaning</option><option>Laundry</option><option>Steam Ironing</option><option>Saree Cleaning</option><option>Suit & Blazer</option><option>Wedding Wear</option><option>Blankets & Quilts</option><option>Stain Removal</option></select></div>
+                        <div class="form-group full"><label for="address">Pickup Address</label><textarea id="address" required placeholder="Enter your pickup address"></textarea></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-button">Request Pickup</button>
+                    <p id="form-message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div><h3>Sharma Drycleaning</h3><p>Professional dry cleaning and garment care, made convenient with doorstep pickup and delivery.</p></div>
+            <div><h4>Quick Links</h4><div class="footer-links"><a href="#services">Services</a><a href="#process">How It Works</a><a href="#about">About Us</a><a href="#reviews">Reviews</a><a href="#contact">Book Pickup</a></div></div>
+            <div><h4>Services</h4><div class="footer-links"><a href="#services">Dry Cleaning</a><a href="#services">Laundry</a><a href="#services">Steam Ironing</a><a href="#services">Saree Cleaning</a><a href="#services">Stain Removal</a></div></div>
+        </div>
+        <div class="copyright">© 2026 Sharma Drycleaning. All Rights Reserved.</div>
+    </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919999999999" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
